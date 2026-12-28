@@ -7,6 +7,7 @@ Employee & Work-Life Balance Analysis | Power BI
 The dashboard provides insights into employee demographics, industry distribution, preferred work modes, satisfaction levels, and future skill development interests.
 
 Objectives:
+
    Analyze employee distribution across different industries.
 
    Understand employee age groups.
@@ -23,11 +24,11 @@ Objectives:
 
  Tools & Technologies:
 
-  Microsoft Power BI
+   Microsoft Power BI
 
-  Data Visualization
+   Data Visualization
 
-  DAX Measures
+   DAX Measures
 
  Dashboard Pages:
 
@@ -79,10 +80,8 @@ Objectives:
 
   Understand future skill development interests.
 
+Project Type
 
+   Data Analytics | Power BI Dashboard
 
-👩‍💻 Project Type
-
-Data Analytics | Power BI Dashboard
-
-This project helped me improve my Power BI skills in data visualization, DAX measures, dashboard design, and interactive reporting.
+   This project helped me improve my Power BI skills in data visualization, DAX measures, dashboard design, and interactive reporting.
